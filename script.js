@@ -37,7 +37,7 @@ const MASTER_MAP = [
             {
                 "groupName": "Network",
                 "items":[
-                    {"name": "Deposco", "shortcutKey": "l", "url": "https://nile-ua.deposco.com/deposco/login"},
+                    {"name": "Deposco", "shortcutKey": "l", "url": "https://nile.deposco.com/deposco/login"},
                     {"name": "Unifi", "shortcutKey": "u", "url": "https://unifi.ui.com/"},
                     {"name": "Verkada", "shortcutKey": "v", "url": "https://terra-rose.command.verkada.com/access/users"}
                 ]
@@ -76,7 +76,7 @@ const MASTER_MAP = [
             {"name": "GitHub", "shortcutKey": "x", "url": "https://github.com/"},
             {"name": "Azure Portal", "shortcutKey": "c", "url": "https://portal.azure.com/#home"},
             {"name": "Sharepoint", "shortcutKey": "q", "url": "https://terrarose.sharepoint.com/_layouts/15/sharepoint.aspx"},
-            {"name": "Code Beautify", "shortcutKey": "e", "url": "https://codebeautify.org/"}
+            {"name": "Deposco UA", "shortcutKey": "l", "url": "https://nile-ua.deposco.com/deposco/login"}
         ]
     }
 ]
